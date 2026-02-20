@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Sistemas Digitales para Negocios desde <span>$6,000 MXN</span></h1>
+        <p>Simplifica y controla tu negocio con nuestros sistemas personalizados.</p>
+        <a href="/register">
+            <button>Solicita tu Demo Gratis</button>
+        </a>
+    </div>
+
+    <div>
+        <img src="{{ url_for('static', filename='images/dashboard.png') }}">
+    </div>
+</section>
+
+<section class="services" id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="service-cards">
+        <div class="card">Sistemas de Ventas</div>
+        <div class="card">Control de Inventarios</div>
+        <div class="card">Agendas de Citas</div>
+        <div class="card">Páginas Web</div>
+    </div>
+</section>
+
+<section class="why">
+    <h2>¿Por Qué Elegirnos?</h2>
+    <div class="service-cards">
+        <div class="card">Ahorra Tiempo</div>
+        <div class="card">Control Total</div>
+        <div class="card">Soporte Directo</div>
+    </div>
+</section>
+
+<section class="testimonial">
+    <h2>Lo Que Dicen Nuestros Clientes</h2>
+    <div class="card" style="margin:40px auto; max-width:700px;">
+        <p>"Gracias a CodeDelta, ahora tengo todo en orden y mis ventas han aumentado."</p>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Agenda Tu Demo Gratis</h2>
+    <a href="/register">
+        <button>Empezar Proyecto</button>
+    </a>
+</section>
+
+{% endblock %}

@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: linear-gradient(135deg, #1e4ed8, #2563eb);
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+.btn-nav {
+    background: #22c55e;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 80px;
+    background: linear-gradient(135deg, #1e4ed8 0%, #2563eb 50%, #3b82f6 100%);
+    color: white;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: white;
+    border-top-left-radius: 100% 60px;
+    border-top-right-radius: 100% 60px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #22c55e;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.hero button {
+    background: #22c55e;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.05);
+}
+
+.hero img {
+    width: 550px;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 120px 20px;
+    background: #f4f6fb;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #1f2937;
+}
+
+/* WHY */
+
+.why {
+    padding: 120px 20px;
+    background: white;
+    text-align: center;
+}
+
+.why h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 260px;
+    box-shadow: 0px 15px 40px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+    text-align: center;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+/* ICONOS (si usas emojis o luego imágenes) */
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* TESTIMONIAL */
+
+.testimonial {
+    padding: 120px 20px;
+    background: #f9fafc;
+    text-align: center;
+}
+
+.testimonial h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 50px;
+    border-radius: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0px 20px 50px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.testimonial-card p {
+    font-size: 18px;
+    color: #4b5563;
+    margin-bottom: 15px;
+}
+
+/* CTA */
+
+.cta {
+    padding: 120px 20px;
+    background: white;
+    text-align: center;
+}
+
+.cta h2 {
+    margin-bottom: 30px;
+}
+
+.cta button {
+    background: #22c55e;
+    padding: 18px 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta button:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+.footer {
+    background: #111827;
+    color: white;
+    padding: 60px 80px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
